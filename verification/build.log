@@ -1,0 +1,25 @@
+⚠ [8941/8951] Replayed Challenge
+warning: Challenge.lean:55:8: declaration uses `sorry`
+warning: Challenge.lean:61:8: declaration uses `sorry`
+warning: Challenge.lean:68:8: declaration uses `sorry`
+⚠ [8945/8951] Replayed Sunflower.Reduction
+warning: Sunflower/Reduction.lean:95:0: automatically included section variable(s) unused in theorem `Sunflower.mem_blockEncode_inl`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Sunflower/Reduction.lean:105:0: automatically included section variable(s) unused in theorem `Sunflower.mem_blockEncode_inr`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Sunflower/Reduction.lean:121:0: automatically included section variable(s) unused in theorem `Sunflower.card_blockEncode`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [8950/8951] Built Sunflower (2.9s)
+Build completed successfully (8951 jobs).

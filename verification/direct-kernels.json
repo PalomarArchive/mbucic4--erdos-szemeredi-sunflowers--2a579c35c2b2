@@ -1,0 +1,207 @@
+{
+  "started_utc": "2026-10-20T10:46:41.121876+00:00",
+  "scope": "Fresh dependency-closure export of the three exact Solution declarations, followed by direct checker replay; not a Palomar sandboxed Comparator result.",
+  "project": "/workspace/scratch/b3464d594275/sunflower_lean",
+  "theorems": [
+    "ErdosSzemeredi.vector_bound",
+    "ErdosSzemeredi.set_bound",
+    "ErdosSzemeredi.sunflower_conjecture"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "source_sha256_before": {
+    "Solution.lean": "7b75a5a1ccbf9c800a8871a8e600cd6958502ad9731911d5a4114bbcbb7fe522",
+    "Challenge.lean": "585c29c12447afd903606cbff0c2fc98be95cb2d97462e5618beb84e3fced087",
+    "lean-toolchain": "8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a",
+    "lake-manifest.json": "a49c8a096a9e0863b4ac757883658786ab057914e2d23c4f8c816581d81a9db6",
+    "Sunflower/Basic.lean": "8c279e724b27a5043b19a00048b02d648aa1451f672db6cfe886325d38ff066c",
+    "Sunflower/CommonSpace.lean": "604339c1e3f628854b0638fd8c6cec13bb699a619a414d54962b85ff890e7a07",
+    "Sunflower/Conjecture.lean": "3874e1de88864e25b52013f08559e2caf7184fc34e8362f491e5b81cdc6ffe13",
+    "Sunflower/Counting.lean": "d9fa74ba85dc545a1fc4999955d8604742c5a4e63598ed9143b94c273ee88afc",
+    "Sunflower/Estimates.lean": "3f97957efbd1e67e2ad105937e9bdfccc197bc8eb73699c8cd0a397a22725285",
+    "Sunflower/ExpansionDefs.lean": "14f3cffac91744ab553a68e61030bb2799af9466dca533f2df83c2f81d989bad",
+    "Sunflower/GridExpansion.lean": "b38c927ab8c79f30bec14ee5bbcf6c42b2c0e67603627d7b2169f3edb134a411",
+    "Sunflower/Interpolation.lean": "8b5c5aadfe62f8aff2d5993be843d2c9db02e149024694f448a04f1c17266b0c",
+    "Sunflower/Main.lean": "5d3bbe8b25eac47792cd9300065f5a78e1e3d63d2cb559a2a5daaa9141c68f94",
+    "Sunflower/ManuscriptNotation.lean": "d755dc5eca27330f3045d76851ca184edd768bd94b5e155f8108924e3c94c942",
+    "Sunflower/Numerical.lean": "b0ba56284ac5645823530d9cfdb19076c47b1d8a696c17ddda7917bbc19c7a12",
+    "Sunflower/Reduction.lean": "18a7fcda2ee547f0862a55ee1c71ac94868ca2a70371bb96137a5c47ca0a1438",
+    "Sunflower/ReductionEstimates.lean": "8ba0d97d29f5827d061b64a1c7d54287e5d5338fe71f2ae6dae7050be0f71b6c",
+    "Sunflower/Tensor.lean": "8c3a26ad3c991f693d9cf5487b09ed109a4544bc928039ac0967c0bb2a3229b1",
+    "Sunflower/VectorBound.lean": "a4e9c690741ff3185cce5d98f3445f4436ca8b9f059324a2a3f1cf97c5c6bc9a"
+  },
+  "toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "binaries": {
+    "lean": {
+      "path": "/workspace/scratch/b3464d594275/.tools/lean-4.35.0-rc2-linux/bin/lean",
+      "sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38"
+    },
+    "leanexport": {
+      "path": "/workspace/scratch/b3464d594275/.tools/lean-4.35.0-rc2-linux/bin/leanexport",
+      "sha256": "c5bc1a10a21e22cbb3671d65987cdef2076833b14182d823ccb2153adf2fa954"
+    },
+    "leanchecker": {
+      "path": "/workspace/scratch/b3464d594275/.tools/lean-4.35.0-rc2-linux/bin/leanchecker",
+      "sha256": "9e36e955a251b1313c8eb5b7fa101282d51df109d34d8bb7c1cfdf51985aba29"
+    },
+    "nanoda_bin": {
+      "path": "/workspace/scratch/b3464d594275/.tools/lean-4.35.0-rc2-linux/bin/nanoda_bin",
+      "sha256": "8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8"
+    },
+    "con-ron": {
+      "path": "/workspace/scratch/b3464d594275/.tools/lean-4.35.0-rc2-linux/bin/con-ron",
+      "sha256": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef"
+    }
+  },
+  "checks": {
+    "nanoda": {
+      "command": [
+        "/workspace/scratch/b3464d594275/.tools/lean-4.35.0-rc2-linux/bin/nanoda_bin",
+        "/workspace/scratch/b3464d594275/tmp/audit/kernels/nanoda.json"
+      ],
+      "exit_code": 0,
+      "seconds": 3.692468996000116,
+      "log": "/workspace/scratch/b3464d594275/tmp/audit/kernels/nanoda.log",
+      "log_sha256": "adc17339f9f40c5289c33f5db306e655dac895252271fb28f87afd5c70fe4c1c",
+      "configuration": {
+        "export_file_path": "/workspace/scratch/b3464d594275/tmp/audit/kernels/solution.ndjson",
+        "use_stdin": false,
+        "permitted_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "unpermitted_axiom_hard_error": true,
+        "unsafe_permit_all_axioms": false,
+        "nat_extension": true,
+        "string_extension": true,
+        "num_threads": 4,
+        "print_success_message": true
+      },
+      "reporting_warning": "The checker reported zero typechecker errors and a pretty-printer-only error: Unable to print axioms. Exit code was 0. An output-only retry with pp_declars=[] also accepted with the same warning; no further retries were made."
+    },
+    "con-ron": {
+      "command": [
+        "/workspace/scratch/b3464d594275/.tools/lean-4.35.0-rc2-linux/bin/con-ron",
+        "--verified",
+        "--jobs=4",
+        "--progress=1000",
+        "/workspace/scratch/b3464d594275/tmp/audit/kernels/solution.ndjson"
+      ],
+      "exit_code": 0,
+      "seconds": 11.574996893999923,
+      "log": "/workspace/scratch/b3464d594275/tmp/audit/kernels/con-ron.log",
+      "log_sha256": "20757ba920073925b4ea4fdc0fca9b53ae23fdf2697fffb223398cc2fe54243c"
+    },
+    "leanchecker": {
+      "command": [
+        "/workspace/scratch/b3464d594275/.tools/lean-4.35.0-rc2-linux/bin/leanchecker",
+        "--from-export",
+        "/workspace/scratch/b3464d594275/tmp/audit/kernels/solution.ndjson"
+      ],
+      "exit_code": 0,
+      "seconds": 15.892006713000228,
+      "log": "/workspace/scratch/b3464d594275/tmp/audit/kernels/leanchecker.log",
+      "log_sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+    }
+  },
+  "export": {
+    "command": [
+      "/workspace/scratch/b3464d594275/.tools/lean-4.35.0-rc2-linux/bin/lake",
+      "env",
+      "/workspace/scratch/b3464d594275/.tools/lean-4.35.0-rc2-linux/bin/leanexport",
+      "Solution",
+      "--",
+      "ErdosSzemeredi.vector_bound",
+      "ErdosSzemeredi.set_bound",
+      "ErdosSzemeredi.sunflower_conjecture"
+    ],
+    "exit_code": 0,
+    "seconds": 31.485430638000253,
+    "path": "/workspace/scratch/b3464d594275/tmp/audit/kernels/solution.ndjson",
+    "bytes": 124914548,
+    "sha256": "1fb7422bea6a529098625c5d7e68ba67793c19af2a7670de06d870308cca4a66"
+  },
+  "source_sha256_after": {
+    "Solution.lean": "7b75a5a1ccbf9c800a8871a8e600cd6958502ad9731911d5a4114bbcbb7fe522",
+    "Challenge.lean": "585c29c12447afd903606cbff0c2fc98be95cb2d97462e5618beb84e3fced087",
+    "lean-toolchain": "8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a",
+    "lake-manifest.json": "a49c8a096a9e0863b4ac757883658786ab057914e2d23c4f8c816581d81a9db6",
+    "Sunflower/Basic.lean": "8c279e724b27a5043b19a00048b02d648aa1451f672db6cfe886325d38ff066c",
+    "Sunflower/CommonSpace.lean": "604339c1e3f628854b0638fd8c6cec13bb699a619a414d54962b85ff890e7a07",
+    "Sunflower/Conjecture.lean": "3874e1de88864e25b52013f08559e2caf7184fc34e8362f491e5b81cdc6ffe13",
+    "Sunflower/Counting.lean": "d9fa74ba85dc545a1fc4999955d8604742c5a4e63598ed9143b94c273ee88afc",
+    "Sunflower/Estimates.lean": "3f97957efbd1e67e2ad105937e9bdfccc197bc8eb73699c8cd0a397a22725285",
+    "Sunflower/ExpansionDefs.lean": "14f3cffac91744ab553a68e61030bb2799af9466dca533f2df83c2f81d989bad",
+    "Sunflower/GridExpansion.lean": "b38c927ab8c79f30bec14ee5bbcf6c42b2c0e67603627d7b2169f3edb134a411",
+    "Sunflower/Interpolation.lean": "8b5c5aadfe62f8aff2d5993be843d2c9db02e149024694f448a04f1c17266b0c",
+    "Sunflower/Main.lean": "5d3bbe8b25eac47792cd9300065f5a78e1e3d63d2cb559a2a5daaa9141c68f94",
+    "Sunflower/ManuscriptNotation.lean": "d755dc5eca27330f3045d76851ca184edd768bd94b5e155f8108924e3c94c942",
+    "Sunflower/Numerical.lean": "b0ba56284ac5645823530d9cfdb19076c47b1d8a696c17ddda7917bbc19c7a12",
+    "Sunflower/Reduction.lean": "18a7fcda2ee547f0862a55ee1c71ac94868ca2a70371bb96137a5c47ca0a1438",
+    "Sunflower/ReductionEstimates.lean": "8ba0d97d29f5827d061b64a1c7d54287e5d5338fe71f2ae6dae7050be0f71b6c",
+    "Sunflower/Tensor.lean": "8c3a26ad3c991f693d9cf5487b09ed109a4544bc928039ac0967c0bb2a3229b1",
+    "Sunflower/VectorBound.lean": "a4e9c690741ff3185cce5d98f3445f4436ca8b9f059324a2a3f1cf97c5c6bc9a"
+  },
+  "sources_unchanged": true,
+  "finished_utc": "2026-10-20T10:47:28.703460+00:00",
+  "all_checkers_exit_zero": true,
+  "export_summary": {
+    "metadata": {
+      "exporter": {
+        "name": "lean4export",
+        "version": "3.1.0"
+      },
+      "format": {
+        "version": "3.1.0"
+      },
+      "lean": {
+        "githash": "11acb17ec6b07a8f9e9173e6845197929540936b",
+        "version": "4.35.0-rc2"
+      }
+    },
+    "ndjson_lines": 2328280,
+    "record_types": {
+      "meta": 1,
+      "in,str": 86863,
+      "il,succ": 226,
+      "ie,sort": 142,
+      "const,ie": 55675,
+      "forallE,ie": 154583,
+      "il,param": 54,
+      "bvar,ie": 143,
+      "app,ie": 1733155,
+      "ie,lam": 205693,
+      "inductive": 674,
+      "in,num": 60530,
+      "ie,proj": 1908,
+      "def": 6139,
+      "il,max": 695,
+      "quot": 4,
+      "thm": 17627,
+      "axiom": 3,
+      "ie,natVal": 123,
+      "il,imax": 57,
+      "ie,letE": 3775,
+      "ie,strVal": 192,
+      "opaque": 18
+    },
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "unsafe_top_level_declarations": [],
+    "requested_theorems_present": {
+      "ErdosSzemeredi.vector_bound": true,
+      "ErdosSzemeredi.set_bound": true,
+      "ErdosSzemeredi.sunflower_conjecture": true
+    },
+    "nanoda_checked_declarations": 25897,
+    "con_ron_accepted_declarations": 24461,
+    "count_note": "Checkers count inductive blocks, constructors, recursors, and quotient primitives differently; these are the exact counts reported by each checker."
+  }
+}

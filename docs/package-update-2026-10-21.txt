@@ -1,0 +1,149 @@
+AUTHORSHIP AMENDMENT, LICENSE OPTIONS, AND SANDBOX STATUS
+21 October 2026
+
+The formalization authors are exactly, in manuscript order:
+  Matija Bucić
+  Fankang He
+  Hyunwoo Lee
+
+This attribution follows the user's explicit instruction. It is recorded in
+project.authors in formalization.yaml and in the project README. Bibliographic
+source authors retain the same three names. Automated assistance remains
+disclosed. This amendment does not assert a new human review or assign
+maintainership. project.responsible_maintainers remains an empty list.
+
+WHAT CHANGED AND WHAT WAS PRESERVED
+
+The metadata and two README files now reflect the assigned authors. This note,
+an integrity amendment, and a new metadata-check record were added. SHA256SUMS
+was refreshed for the updated package; its original contents are retained as
+verification/SHA256SUMS.original.txt.
+
+All 19 Lean source files, the dependency manifest and toolchain, Comparator
+configuration, workflows, verification scripts, original checker logs and JSON
+records, and the six-page PDF report are preserved byte for byte. No Lean build
+or kernel replay was rerun for this attribution-only amendment. Hash matching
+links the unchanged sources to the original recorded verification evidence;
+it does not independently repeat those proof checks.
+
+The PDF, its generator, verification/local-preflight.json, and
+verification/package-integrity.json describe the 20 October snapshot. Their
+references to unassigned authors are historical. This amendment and
+verification/authorship-update-integrity.json record the later change.
+verification/authorship-update-preflight.json records the new local check.
+The dependency cache is intentionally absent from the archive, so the local
+source preflight also reports the missing Mathlib checkout until dependencies
+are restored. The earlier source-pass record is preserved, not overwritten.
+
+ACTUAL LICENSE STATE
+
+project.license is still an empty string. No operative conventional root
+license file is present. LICENSE.proposed contains an unapplied Apache-2.0
+proposal and has not been promoted to LICENSE. Choosing authors does not
+choose a license. Responsible maintainers and licensing still need completion,
+so the metadata remains marked as a draft.
+
+The vendored metadata schema has its own Apache-2.0 license, retained in
+scripts/schemas/UPSTREAM_LICENSE.txt. No third-party Lean core or manuscript
+is bundled. The manuscript's license is recorded as unknown; dependencies
+retain their own terms. Any project license must respect rights in reused
+material and does not automatically relicense the paper or Mathlib.
+
+Palomar requires exactly one conventional root license file with one detectable
+standard SPDX license matching project.license exactly. Apache-2.0 is an
+example, not a mandatory choice. A bare SPDX label without the corresponding
+license text is not a substitute for a detectable standard license.
+
+SENSIBLE OPTIONS
+
+Apache-2.0 -- recommended default. Permits commercial reuse, private changes,
+and proprietary derivatives. Redistribution preserves the license and relevant
+notices, marks changes, and retains applicable NOTICE material if present.
+Includes an express contributor patent grant with patent-litigation
+termination. It matches Mathlib and Palomar's starter project, which makes
+future sharing of reusable lemmas straightforward.
+
+MIT -- a strong simpler alternative. Broad reuse, including commercial and
+proprietary reuse, subject to retaining copyright and permission notices in
+copies or substantial portions. Shorter than Apache-2.0, with no express
+patent-license clause.
+
+BSD-3-Clause -- similar permissive reuse with notice requirements, plus a
+clause preventing use of authors' names to endorse derived products without
+permission. No express patent-license clause.
+
+MPL-2.0 -- file-level copyleft. Distributed modifications to covered files
+remain available under MPL; those files can be combined with differently
+licensed code. Consider it if retaining openness of changes to these files
+matters more than unrestricted incorporation elsewhere.
+
+GPL-3.0-only or GPL-3.0-or-later -- stronger copyleft for distributed covered
+derivatives, with corresponding-source duties for object-code distribution.
+Commercial use and private modifications remain permitted. Reuse in an
+Apache-only library may need separate permission. This does not imply that
+every mathematical result using the project automatically becomes GPL.
+
+Creative Commons licenses suit prose better than Lean software; Creative
+Commons discourages applying its ordinary licenses to software. NC restricts
+commercial reuse; ND restricts sharing adaptations. A single standard software
+license is the clearest route for this repository. Releasing the paper is a
+separate choice.
+
+These choices preserve authorship; they grant reuse rights rather than assign
+copyright away. Legal notice requirements are distinct from a scholarly
+citation request. No license has been selected by this amendment.
+
+THE PRIOR COMPARATOR ERROR
+
+  bwrap: Can't mount proc on /newroot/proc: Operation not permitted
+
+Bubblewrap was creating the Linux sandbox and tried to mount its /proc
+filesystem. The operating system refused the operation. /newroot/proc names
+a location inside the temporary sandbox filesystem. This failure precedes the
+sandboxed comparison command; it is not a Lean type-checking error or a
+Challenge/Solution mismatch.
+
+The line identifies a host sandbox restriction but does not establish the
+exact cause. Nested containers, namespace permissions, security policy, or
+masked /proc paths can cause this symptom. It is insufficient evidence to
+identify one specific capability or seccomp rule as responsible.
+
+The retained comparator-vector.log belongs to an earlier attempt on the vector
+theorem alone. It does not certify the final three-theorem configuration. The
+successful Lean, NanoDa, and con-ron runs remain evidence for the recorded
+export; they do not turn this failed sandbox start into a Comparator pass.
+
+Run the sandboxed check on a suitable Linux VM or GitHub runner that supports
+the required namespace and proc mounts. Preserve the selected Lean toolchain
+and sandbox protections. For a complete predictive mechanical check, run the
+official reusable workflow in mode full at the exact public source commit,
+with workflow and pipeline_commit pinned to the same revision. Such a run
+does not itself register the result. No new Palomar run or submission was
+performed for this amendment.
+
+PRIMARY REFERENCES
+
+Palomar repository-license policy:
+https://github.com/PalomarRegistry/PalomarPolicy/blob/main/CONTRIBUTING.md#25-repository-licence
+Palomar full-workflow instructions:
+https://github.com/PalomarRegistry/PalomarSubmission#readme
+Palomar starter project:
+https://github.com/PalomarRegistry/PalomarTemplate
+Mathlib license:
+https://github.com/leanprover-community/mathlib4/blob/master/LICENSE
+Apache-2.0 text:
+https://www.apache.org/licenses/LICENSE-2.0
+MIT text:
+https://opensource.org/license/mit
+BSD-3-Clause text:
+https://opensource.org/license/BSD-3-clause
+Mozilla MPL explanation:
+https://www.mozilla.org/en-US/MPL/2.0/FAQ/
+GPLv3 text:
+https://www.gnu.org/licenses/gpl-3.0.html
+Creative Commons software guidance:
+https://creativecommons.org/faq/#can-i-apply-a-creative-commons-license-to-software
+Bubblewrap implementation:
+https://github.com/containers/bubblewrap/blob/main/bubblewrap.c
+Bubblewrap discussion of this exact nested-container symptom:
+https://github.com/containers/bubblewrap/issues/284

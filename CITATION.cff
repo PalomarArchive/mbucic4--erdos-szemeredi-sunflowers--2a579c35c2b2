@@ -1,0 +1,30 @@
+cff-version: "1.2.0"
+message: >-
+  If you use this formalization, please cite the source paper listed below.
+  The formalization authors are Matija Bucić, Fankang He, and Hyunwoo Lee.
+type: software
+title: "The Erdős–Szemerédi sunflower conjecture in Lean"
+authors:
+  - family-names: "Bucić"
+    given-names: "Matija"
+  - family-names: "He"
+    given-names: "Fankang"
+  - family-names: "Lee"
+    given-names: "Hyunwoo"
+license: "AGPL-3.0"
+preferred-citation:
+  type: article
+  title: "Proof of the Erdős-Szemerédi sunflower conjecture"
+  authors:
+    - family-names: "Bucić"
+      given-names: "Matija"
+    - family-names: "He"
+      given-names: "Fankang"
+    - family-names: "Lee"
+      given-names: "Hyunwoo"
+  year: 2026
+  doi: "10.48550/arXiv.2610.26686"
+  url: "https://arxiv.org/abs/2610.26686"
+  identifiers:
+    - type: other
+      value: "arXiv:2610.26686v1"

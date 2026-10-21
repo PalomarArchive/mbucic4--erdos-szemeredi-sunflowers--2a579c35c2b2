@@ -1,0 +1,64 @@
+PUBLIC METADATA REVIEW
+21 October 2026
+
+These files are prepared locally. This task has not pushed a repository,
+submitted to Palomar, or registered a result.
+
+MAIN METADATA TO REVIEW
+
+formalization.yaml
+  Project title and abstract; the three formalization authors; AGPL-3.0
+  license; responsible maintainer Matija Bucić; mathematical classification;
+  source paper title, authors, arXiv v1 link, DOI, attachment checksum, and
+  relationship "formalizes"; AI assistance and model disclosure; theorem
+  scope; fidelity differences; review and verification limitations.
+
+CITATION.cff
+  Software title, authors, and license. Its preferred-citation names the source
+  paper by Matija Bucić, Fankang He, and Hyunwoo Lee, arXiv:2610.26686, DOI
+  10.48550/arXiv.2610.26686. This is a scholarly citation request, not an
+  additional restriction on the AGPL grant.
+
+LICENSE and README.md
+  Full standard AGPL version 3 text and an explicit version-3-only project
+  grant, paper credit, mathematical account, exact verification scope, and
+  remaining preparation steps. The vendored metadata schema keeps its
+  separate upstream Apache-2.0 terms.
+
+TECHNICAL METADATA THAT WOULD ALSO BE READABLE
+
+comparator.json
+  Challenge/Solution module names, three compared theorem names, and the
+  three permitted standard axioms.
+
+lean-toolchain, lakefile.toml, lake-manifest.json
+  Lean 4.35.0-rc2, project build settings, dependency URLs, and exact revisions.
+
+scripts/policy-provenance.json and .github/workflows/*.yml
+  The policy/schema/workflow snapshots and reproducibility instructions.
+
+verification/*.json, verification/*.log, verification/*.txt, and docs/
+  Historical check results, commands and host paths recorded by the original
+  environment, checksums, reports, amendment records, and their stated limits.
+  Historical records retain their earlier metadata status rather than being
+  rewritten to claim new verification.
+
+PUBLICATION VISIBILITY
+
+If the entire package is committed to a public GitHub repository, every
+committed file is readable, not just formalization.yaml. Git commits also
+carry their configured author/committer names and email addresses. No new
+contact addresses, GitHub identities, or ORCID identifiers have been invented
+or added to this package.
+
+Palomar extracts registry fields from repository metadata, and its verification
+and registration processes make additional evidence public as documented in
+its privacy policy. Repository metadata is distinct from the later submission
+form's authorization declaration. No repository URL, source commit SHA, or
+authorization declaration has been fabricated here.
+
+The submission snapshot records Matija Bucić as responsible maintainer.
+Authorship, maintainership, and the license fields are filled. The complete
+sandboxed Comparator and full mechanical preflight remain outstanding.
+
+Reference: https://palomar-registry.org/privacy

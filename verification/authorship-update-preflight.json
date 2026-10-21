@@ -1,0 +1,144 @@
+{
+  "scope": "static-local-source-and-metadata-preflight",
+  "policy_snapshot": "2026-10-20",
+  "checked_at_utc": "2026-10-21T19:32:43.499647+00:00",
+  "status": "fail",
+  "source_status": "fail",
+  "metadata_status": "fail",
+  "palomar_full_mechanical_verification": "not_run",
+  "lean_kernel_verification": "not_run_by_this_script",
+  "comparator_verification": "not_run_by_this_script",
+  "official_license_detection": "not_run",
+  "errors": [
+    {
+      "section": "source",
+      "message": "pinned Mathlib checkout missing; run lake exe cache get first"
+    },
+    {
+      "section": "metadata",
+      "message": "formalization.yaml has an explicit draft/unfinished header"
+    },
+    {
+      "section": "metadata",
+      "message": "v0.4 schema project.license: '' should be non-empty"
+    },
+    {
+      "section": "metadata",
+      "message": "project.responsible_maintainers must name at least one responsible human"
+    },
+    {
+      "section": "metadata",
+      "message": "project.license must be a chosen standard SPDX identifier"
+    },
+    {
+      "section": "metadata",
+      "message": "exactly one conventional root license file is required"
+    }
+  ],
+  "warnings": [],
+  "facts": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "source_files": [
+      {
+        "path": "Challenge.lean",
+        "lines": 74,
+        "sha256": "585c29c12447afd903606cbff0c2fc98be95cb2d97462e5618beb84e3fced087"
+      },
+      {
+        "path": "Solution.lean",
+        "lines": 30,
+        "sha256": "7b75a5a1ccbf9c800a8871a8e600cd6958502ad9731911d5a4114bbcbb7fe522"
+      },
+      {
+        "path": "Sunflower.lean",
+        "lines": 6,
+        "sha256": "f3fb125ab0d63298e987e366fd083350568a249c7d7f54993f1098e8b4658831"
+      },
+      {
+        "path": "scripts/AxiomAudit.lean",
+        "lines": 14,
+        "sha256": "ee9d74b8019aee7954656b8968759e7640977c25665234495f49246271ee8cc4"
+      },
+      {
+        "path": "Sunflower/Basic.lean",
+        "lines": 74,
+        "sha256": "8c279e724b27a5043b19a00048b02d648aa1451f672db6cfe886325d38ff066c"
+      },
+      {
+        "path": "Sunflower/CommonSpace.lean",
+        "lines": 191,
+        "sha256": "604339c1e3f628854b0638fd8c6cec13bb699a619a414d54962b85ff890e7a07"
+      },
+      {
+        "path": "Sunflower/Conjecture.lean",
+        "lines": 134,
+        "sha256": "3874e1de88864e25b52013f08559e2caf7184fc34e8362f491e5b81cdc6ffe13"
+      },
+      {
+        "path": "Sunflower/Counting.lean",
+        "lines": 176,
+        "sha256": "d9fa74ba85dc545a1fc4999955d8604742c5a4e63598ed9143b94c273ee88afc"
+      },
+      {
+        "path": "Sunflower/Estimates.lean",
+        "lines": 53,
+        "sha256": "3f97957efbd1e67e2ad105937e9bdfccc197bc8eb73699c8cd0a397a22725285"
+      },
+      {
+        "path": "Sunflower/ExpansionDefs.lean",
+        "lines": 27,
+        "sha256": "14f3cffac91744ab553a68e61030bb2799af9466dca533f2df83c2f81d989bad"
+      },
+      {
+        "path": "Sunflower/GridExpansion.lean",
+        "lines": 150,
+        "sha256": "b38c927ab8c79f30bec14ee5bbcf6c42b2c0e67603627d7b2169f3edb134a411"
+      },
+      {
+        "path": "Sunflower/Interpolation.lean",
+        "lines": 363,
+        "sha256": "8b5c5aadfe62f8aff2d5993be843d2c9db02e149024694f448a04f1c17266b0c"
+      },
+      {
+        "path": "Sunflower/Main.lean",
+        "lines": 48,
+        "sha256": "5d3bbe8b25eac47792cd9300065f5a78e1e3d63d2cb559a2a5daaa9141c68f94"
+      },
+      {
+        "path": "Sunflower/ManuscriptNotation.lean",
+        "lines": 23,
+        "sha256": "d755dc5eca27330f3045d76851ca184edd768bd94b5e155f8108924e3c94c942"
+      },
+      {
+        "path": "Sunflower/Numerical.lean",
+        "lines": 154,
+        "sha256": "b0ba56284ac5645823530d9cfdb19076c47b1d8a696c17ddda7917bbc19c7a12"
+      },
+      {
+        "path": "Sunflower/Reduction.lean",
+        "lines": 313,
+        "sha256": "18a7fcda2ee547f0862a55ee1c71ac94868ca2a70371bb96137a5c47ca0a1438"
+      },
+      {
+        "path": "Sunflower/ReductionEstimates.lean",
+        "lines": 101,
+        "sha256": "8ba0d97d29f5827d061b64a1c7d54287e5d5338fe71f2ae6dae7050be0f71b6c"
+      },
+      {
+        "path": "Sunflower/Tensor.lean",
+        "lines": 154,
+        "sha256": "8c3a26ad3c991f693d9cf5487b09ed109a4544bc928039ac0967c0bb2a3229b1"
+      },
+      {
+        "path": "Sunflower/VectorBound.lean",
+        "lines": 55,
+        "sha256": "a4e9c690741ff3185cce5d98f3445f4436ca8b9f059324a2a3f1cf97c5c6bc9a"
+      }
+    ],
+    "source_file_count": 19,
+    "source_bytes": 403619,
+    "deliberate_challenge_holes": 3,
+    "metadata_schema_sha256": "25ff6b25ca4511635aff4443cf20480c15e59dddf19591c730950b442ea54fce",
+    "metadata_sha256": "73e4d4aeccedd71dc0d0effd62fd830ba3036076539e2a4b7e59d262e0a3dc53"
+  }
+}

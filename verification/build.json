@@ -1,0 +1,13 @@
+{
+  "command": [
+    "/workspace/scratch/b3464d594275/.tools/lean-4.35.0-rc2-linux/bin/lake",
+    "build"
+  ],
+  "cwd": "/workspace/scratch/b3464d594275/sunflower_lean",
+  "started_utc": "2026-10-20T10:56:34.517654+00:00",
+  "seconds": 7.291621637999924,
+  "exit_code": 0,
+  "kind": "final incremental project build",
+  "toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "note": "Mathlib dependency cache was restored from the pinned upstream revision; the final Solution dependency closure was independently replayed as recorded in direct-kernels.json."
+}

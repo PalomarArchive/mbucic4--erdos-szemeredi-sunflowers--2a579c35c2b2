@@ -1,0 +1,45 @@
+{
+  "method": "Whitespace-normalized source comparison of theorem headers and copied definition bodies; an additional source check, not a substitute for Comparator.",
+  "theorems": {
+    "vector_bound": {
+      "exact_normalized_header_match": true
+    },
+    "set_bound": {
+      "exact_normalized_header_match": true
+    },
+    "sunflower_conjecture": {
+      "exact_normalized_header_match": true
+    }
+  },
+  "definitions": {
+    "Monochromatic": {
+      "exact_normalized_source_match": true
+    },
+    "VectorPattern": {
+      "exact_normalized_source_match": true
+    },
+    "VectorSunflowerFree": {
+      "exact_normalized_source_match": true
+    },
+    "SetPattern": {
+      "exact_normalized_source_match": true
+    },
+    "SetSunflowerFree": {
+      "exact_normalized_source_match": true
+    },
+    "vectorBase": {
+      "exact_normalized_source_match": true
+    }
+  },
+  "all_match": true,
+  "Challenge.lean": {
+    "sha256": "585c29c12447afd903606cbff0c2fc98be95cb2d97462e5618beb84e3fced087",
+    "bytes": 3026,
+    "lines": 74
+  },
+  "Solution.lean": {
+    "sha256": "7b75a5a1ccbf9c800a8871a8e600cd6958502ad9731911d5a4114bbcbb7fe522",
+    "bytes": 1101,
+    "lines": 30
+  }
+}

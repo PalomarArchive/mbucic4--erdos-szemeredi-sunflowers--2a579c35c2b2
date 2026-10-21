@@ -1,0 +1,70 @@
+AGPL LICENSE AND PUBLIC PAPER CREDIT AMENDMENT
+21 October 2026
+
+At the user's instruction, the original project files are released under the
+GNU Affero General Public License, version 3 only. The full, unmodified
+standard text is in the root LICENSE file. The project notice is in README.md.
+
+formalization.yaml and CITATION.cff use AGPL-3.0. This is the identifier emitted
+by Licensee 10.0.0, the detector in the package's pinned PalomarSubmission
+revision d4e41c1d5b0d114c4859e6e5831dc6d3ad1d0d44. Current SPDX calls this
+version-only choice AGPL-3.0-only and deprecates the older identifier; the
+metadata spelling is retained here for Palomar's exact-match detector. The
+grant does not include an "or later" option.
+
+AGPL permits commercial reuse. Distribution of covered modified versions
+carries copyleft and source obligations. Section 13 additionally requires a
+modified version supporting remote network interaction to offer its
+corresponding source to those users. The exact license text governs. No extra
+citation restriction has been added.
+
+The earlier unapplied Apache proposal has been relocated from LICENSE.proposed
+to docs/history/Apache-2.0-unapplied-proposal.txt. It is historical material,
+not an alternative license for the original project files. The vendored schema
+and scripts/schemas/UPSTREAM_LICENSE.txt retain their upstream Apache-2.0
+license. Dependencies and the paper retain their own rights.
+
+The mathematical source is credited as:
+  Matija Bucić, Fankang He, and Hyunwoo Lee,
+  Proof of the Erdős-Szemerédi sunflower conjecture,
+  arXiv:2610.26686 (2026).
+  https://arxiv.org/abs/2610.26686
+  DOI: 10.48550/arXiv.2610.26686
+
+The arXiv record lists version 1, submitted 19 October 2026. The versioned
+record is stored in sources[0].id; the unversioned URL, DOI, and original
+attachment checksum are also recorded. The user identified this public record
+as the paper supplied to develop the formalization. The public PDF has not
+been compared byte for byte with the original attachment. arXiv lists its
+non-exclusive distribution license; this software license does not relicense
+the mathematical paper.
+
+CITATION.cff makes that paper the preferred scholarly citation. The README
+and metadata acknowledgements also credit it. The three formalization authors
+remain exactly Matija Bucić, Fankang He, and Hyunwoo Lee, in that order.
+
+No Lean source, proof configuration, dependency pin, original verification
+script, original checker record, or six-page verification report was changed.
+The previous authorship-only amendment records are also retained. New checks
+are recorded separately as verification/license-source-update-preflight.json
+and verification/license-source-update-integrity.json. SHA256SUMS is updated;
+its preceding version is preserved as
+verification/SHA256SUMS.authorship-update.txt.
+
+The original and earlier amendment records describe their own historical
+states. In particular, their unselected-license statements are superseded by
+this amendment. No proof checks, sandboxed Comparator, public push, or Palomar
+submission were performed for this metadata and licensing update. Responsible
+maintainers remain unselected; the metadata stays marked as a draft for that
+reason. The restored archive also lacks the intentionally excluded dependency
+cache, so a full local source preflight reports the missing Mathlib checkout.
+
+docs/public-metadata.txt inventories the files intended for public review.
+
+Primary references:
+https://arxiv.org/abs/2610.26686
+https://arxiv.org/licenses/nonexclusive-distrib/1.0/
+https://spdx.org/licenses/AGPL-3.0-only.html
+https://raw.githubusercontent.com/spdx/license-list-data/main/text/AGPL-3.0-only.txt
+https://github.com/PalomarRegistry/PalomarSubmission/blob/d4e41c1d5b0d114c4859e6e5831dc6d3ad1d0d44/scripts/detect_license.rb
+https://github.com/licensee/licensee/blob/v10.0.0/vendor/choosealicense.com/_licenses/agpl-3.0.txt

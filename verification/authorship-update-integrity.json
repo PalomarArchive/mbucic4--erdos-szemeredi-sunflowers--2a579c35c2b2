@@ -1,0 +1,285 @@
+{
+  "amendment_date": "2026-10-21",
+  "checked_at_utc": "2026-10-21T19:33:31.308529+00:00",
+  "scope": "Authorship metadata amendment and archive preservation audit; not a new proof verification",
+  "formalization_authors": [
+    "Matija Bucić",
+    "Fankang He",
+    "Hyunwoo Lee"
+  ],
+  "original_archive": {
+    "filename": "erdos_szemeredi_lean_submission.original.zip",
+    "bytes": 207132,
+    "sha256": "27c49d51fcb998de2ae114d9af15a5702f9c65230798aef2fd9866970e6d38b7",
+    "zip_integrity": "pass",
+    "all_original_SHA256SUMS_entries_match": true,
+    "manifest_entry_count": 56,
+    "member_count": 57
+  },
+  "modified_original_files": [
+    {
+      "path": "README.md",
+      "before_sha256": "0ff7598c2991380fc8b4c28f7c6b73529d18bc6b72e14e1abcb310d8b9174716",
+      "after_sha256": "1b01ebbff0c4c6b32b4076bf62770425929096b03c0bc271c75170433785f5ac"
+    },
+    {
+      "path": "formalization.yaml",
+      "before_sha256": "ef27842f12f83071a7d0710fa5b13c2187bbb08da5cab80df54268511fe3448d",
+      "after_sha256": "73e4d4aeccedd71dc0d0effd62fd830ba3036076539e2a4b7e59d262e0a3dc53"
+    },
+    {
+      "path": "scripts/README.md",
+      "before_sha256": "689c50091156de6e54d3a124aff051262b8042c29365ddfe3d0d5c8107580c8c",
+      "after_sha256": "fb949ccc724e0f36a3faaed27bac50141f0952cf0fca75e902f523eedfe3286d"
+    }
+  ],
+  "package_manifest": "SHA256SUMS refreshed; original preserved in verification/SHA256SUMS.original.txt",
+  "added_files": [
+    "docs/package-update-2026-10-21.txt",
+    "verification/authorship-update-preflight.json",
+    "verification/authorship-update-integrity.json",
+    "verification/SHA256SUMS.original.txt"
+  ],
+  "unchanged_original_files": [
+    {
+      "path": ".github/workflows/lean.yml",
+      "sha256": "2b17f62dbc8c40fedea965c9fdedec9c85ec55eb57c07f87c763746290f03bff"
+    },
+    {
+      "path": ".github/workflows/palomar-preflight.yml",
+      "sha256": "6572790ecbfe59e63c2577d10d366e17debdaec449ec18854f7a503cd8685cc5"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "d39478fa269c1cf1d2e67bd68b49cc7aa274d228e35349d3a22a04aa5ab68427"
+    },
+    {
+      "path": "Challenge.lean",
+      "sha256": "585c29c12447afd903606cbff0c2fc98be95cb2d97462e5618beb84e3fced087"
+    },
+    {
+      "path": "LICENSE.proposed",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "Solution.lean",
+      "sha256": "7b75a5a1ccbf9c800a8871a8e600cd6958502ad9731911d5a4114bbcbb7fe522"
+    },
+    {
+      "path": "Sunflower.lean",
+      "sha256": "f3fb125ab0d63298e987e366fd083350568a249c7d7f54993f1098e8b4658831"
+    },
+    {
+      "path": "Sunflower/Basic.lean",
+      "sha256": "8c279e724b27a5043b19a00048b02d648aa1451f672db6cfe886325d38ff066c"
+    },
+    {
+      "path": "Sunflower/CommonSpace.lean",
+      "sha256": "604339c1e3f628854b0638fd8c6cec13bb699a619a414d54962b85ff890e7a07"
+    },
+    {
+      "path": "Sunflower/Conjecture.lean",
+      "sha256": "3874e1de88864e25b52013f08559e2caf7184fc34e8362f491e5b81cdc6ffe13"
+    },
+    {
+      "path": "Sunflower/Counting.lean",
+      "sha256": "d9fa74ba85dc545a1fc4999955d8604742c5a4e63598ed9143b94c273ee88afc"
+    },
+    {
+      "path": "Sunflower/Estimates.lean",
+      "sha256": "3f97957efbd1e67e2ad105937e9bdfccc197bc8eb73699c8cd0a397a22725285"
+    },
+    {
+      "path": "Sunflower/ExpansionDefs.lean",
+      "sha256": "14f3cffac91744ab553a68e61030bb2799af9466dca533f2df83c2f81d989bad"
+    },
+    {
+      "path": "Sunflower/GridExpansion.lean",
+      "sha256": "b38c927ab8c79f30bec14ee5bbcf6c42b2c0e67603627d7b2169f3edb134a411"
+    },
+    {
+      "path": "Sunflower/Interpolation.lean",
+      "sha256": "8b5c5aadfe62f8aff2d5993be843d2c9db02e149024694f448a04f1c17266b0c"
+    },
+    {
+      "path": "Sunflower/Main.lean",
+      "sha256": "5d3bbe8b25eac47792cd9300065f5a78e1e3d63d2cb559a2a5daaa9141c68f94"
+    },
+    {
+      "path": "Sunflower/ManuscriptNotation.lean",
+      "sha256": "d755dc5eca27330f3045d76851ca184edd768bd94b5e155f8108924e3c94c942"
+    },
+    {
+      "path": "Sunflower/Numerical.lean",
+      "sha256": "b0ba56284ac5645823530d9cfdb19076c47b1d8a696c17ddda7917bbc19c7a12"
+    },
+    {
+      "path": "Sunflower/Reduction.lean",
+      "sha256": "18a7fcda2ee547f0862a55ee1c71ac94868ca2a70371bb96137a5c47ca0a1438"
+    },
+    {
+      "path": "Sunflower/ReductionEstimates.lean",
+      "sha256": "8ba0d97d29f5827d061b64a1c7d54287e5d5338fe71f2ae6dae7050be0f71b6c"
+    },
+    {
+      "path": "Sunflower/Tensor.lean",
+      "sha256": "8c3a26ad3c991f693d9cf5487b09ed109a4544bc928039ac0967c0bb2a3229b1"
+    },
+    {
+      "path": "Sunflower/VectorBound.lean",
+      "sha256": "a4e9c690741ff3185cce5d98f3445f4436ca8b9f059324a2a3f1cf97c5c6bc9a"
+    },
+    {
+      "path": "comparator.json",
+      "sha256": "6f326d7184163b233ba6d1e8756a3afe57fe30a3fdf918287df09a9a4489744c"
+    },
+    {
+      "path": "docs/erdos_szemeredi_lean_verification.pdf",
+      "sha256": "6afb695de8a46d009d0a48a08c3fdb3b8f33e274e1f442ffe88a045a850c191d"
+    },
+    {
+      "path": "docs/make-verification-report.py",
+      "sha256": "b80c6fa4d8884a29f144ffb2a711b99a0c1cece1308361296509b1e4c03b8c16"
+    },
+    {
+      "path": "docs/report-requirements.txt",
+      "sha256": "f92b960bb620e14dbd125112df3f96e70beac093cc7c51603dcf19a643f71562"
+    },
+    {
+      "path": "lake-manifest.json",
+      "sha256": "a49c8a096a9e0863b4ac757883658786ab057914e2d23c4f8c816581d81a9db6"
+    },
+    {
+      "path": "lakefile.toml",
+      "sha256": "4adf61ac34ee1ca5ab55067484de0187da96d95e6c096a771c89d410927528fa"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a"
+    },
+    {
+      "path": "scripts/AxiomAudit.lean",
+      "sha256": "ee9d74b8019aee7954656b8968759e7640977c25665234495f49246271ee8cc4"
+    },
+    {
+      "path": "scripts/policy-provenance.json",
+      "sha256": "8a6b60514b093c92733f5c326f07b2f5b3ce2799a994c4c4204fc59eaeaf8924"
+    },
+    {
+      "path": "scripts/preflight-requirements.txt",
+      "sha256": "f5337699e11958c90351fd6a953ba6820bf7487de0f4df76faef8db4db36ea93"
+    },
+    {
+      "path": "scripts/preflight.py",
+      "sha256": "9c6569586e0db778a62110bac0fe08699823614efac734f07769e43ab3e96161"
+    },
+    {
+      "path": "scripts/replay-kernels.py",
+      "sha256": "72b3f925439281797ab34c58e5381043a1ef5ac19f025c99ba9a7b8146587bac"
+    },
+    {
+      "path": "scripts/schemas/UPSTREAM_LICENSE.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "scripts/schemas/formalization-v0.4.schema.json",
+      "sha256": "25ff6b25ca4511635aff4443cf20480c15e59dddf19591c730950b442ea54fce"
+    },
+    {
+      "path": "scripts/verify-comparator.sh",
+      "sha256": "4fefa0e6c779448143b3164f56e96c3b6f719de67da335fa445127ab55f9b1e2"
+    },
+    {
+      "path": "verification/axioms.log",
+      "sha256": "c0e57aae59fa936b08ee9dcbffae36e0e6f16fcff64620bd704553b5a6560c23"
+    },
+    {
+      "path": "verification/build.json",
+      "sha256": "736ccd5349de5069c76be826e260ba32048335f4324db671b75b9c68c52211b2"
+    },
+    {
+      "path": "verification/build.log",
+      "sha256": "04356d58f360b762b4684076bcd8ea9f38d2b248f424fa053b48e6677caabfe2"
+    },
+    {
+      "path": "verification/comparator-vector.log",
+      "sha256": "0559d563ff5f9bc1e33d889adfb4ec9f9c973c8a08a7c0b284b04c65364d75d3"
+    },
+    {
+      "path": "verification/con-ron.log",
+      "sha256": "20757ba920073925b4ea4fdc0fca9b53ae23fdf2697fffb223398cc2fe54243c"
+    },
+    {
+      "path": "verification/direct-kernels.json",
+      "sha256": "5ab47cef26acefeaf40eb92246722877d47149cdfe3cb382dcae4f5300f87780"
+    },
+    {
+      "path": "verification/export-summary.json",
+      "sha256": "7cb777531014a26ead4f93f2c04441c025dff38f7d46fdb0f769ec94e7406300"
+    },
+    {
+      "path": "verification/formal-statement-review.txt",
+      "sha256": "580b82ea001d927efd30741b0780566e6e3fca714438eea5b45c16dc3559c199"
+    },
+    {
+      "path": "verification/leanchecker.log",
+      "sha256": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+    },
+    {
+      "path": "verification/local-preflight.json",
+      "sha256": "c2c16c4df575733f40adb56240b74b0d4ea8927cc2cceb54d08285fceb323b35"
+    },
+    {
+      "path": "verification/nanoda-config.json",
+      "sha256": "800fe769ff30544b8aaa8caf1a9b948414b2698ff96886cc03fa0a525ff74c9e"
+    },
+    {
+      "path": "verification/nanoda.log",
+      "sha256": "adc17339f9f40c5289c33f5db306e655dac895252271fb28f87afd5c70fe4c1c"
+    },
+    {
+      "path": "verification/package-integrity.json",
+      "sha256": "4f66fe04608ba1d988ea073e11b62abca478cb98c5b8307606be5263ae9b6488"
+    },
+    {
+      "path": "verification/report-qa.json",
+      "sha256": "5e8b25bfb786ec990fb7e2a1b104dffda5e4fa38cd9ffe940eb4ef750f023878"
+    },
+    {
+      "path": "verification/source-preflight.json",
+      "sha256": "cb28ada180a27f1be71186c46853c37eb1a2c9883a9543a909124fd7be644107"
+    },
+    {
+      "path": "verification/statement-surface-comparison.json",
+      "sha256": "b4cf2d3ee1fffea3de605267c24e25801df7e01208c309fd4f2ba79a3ad7cd39"
+    }
+  ],
+  "preservation": {
+    "all_19_lean_sources_byte_identical": true,
+    "original_verification_artifacts_byte_identical": true,
+    "checker_log_hashes_match_recorded_kernel_results": true,
+    "sources_match_original_preflight_and_kernel_hashes": true,
+    "dependency_manifest_toolchain_comparator_workflows_and_scripts_unchanged": true,
+    "original_six_page_report_and_generator_byte_identical": true,
+    "proposed_and_upstream_licenses_byte_identical": true
+  },
+  "new_checks": {
+    "YAML_parse": "pass",
+    "exact_author_list": "pass",
+    "bibliographic_authors_unchanged": "pass",
+    "metadata_authors_errors": [],
+    "local_preflight_file": "verification/authorship-update-preflight.json",
+    "local_preflight_status": "fail for remaining draft/maintainer/license choices and absent dependency cache",
+    "validator_versions": {
+      "PyYAML": "6.0.3",
+      "jsonschema": "4.25.1"
+    },
+    "validator_note": "jsonschema 4.25.1 was available for this metadata amendment; original scripts and requirements are preserved unchanged."
+  },
+  "new_lean_build": "not run; all Lean sources unchanged",
+  "new_independent_kernel_replay": "not run; original results preserved",
+  "palomar_sandboxed_comparator": "no new result; historical sandbox startup restriction remains outstanding",
+  "project_license": "unselected; no license applied",
+  "responsible_maintainers": "unselected",
+  "external_submission": "not performed"
+}

@@ -1,0 +1,18 @@
+SUBMISSION SNAPSHOT PREPARATION -- 21 October 2026
+
+The locally prepared submission snapshot names Matija Bucić as responsible
+maintainer. Formalization authors remain Matija Bucić, Fankang He, and Hyunwoo
+Lee; project licensing remains AGPL-3.0 and the mathematical source remains
+arXiv:2610.26686. Source type is now paper, consistent with policy terminology.
+
+The full reusable preflight workflow now includes the required
+"authorization_relationship": "maintainer" option. Palomar uses this value
+for a responsible author or maintainer of the substantive formalization.
+The workflow remains pinned to the same PalomarSubmission revision, uses
+mode full and execution_profile palomar-standard-v1, and selects comparator.json.
+
+No Lean source, dependency pin, Comparator target, or historical verification
+artifact was changed. Local validation and any subsequent full workflow
+results are recorded separately. Earlier amendment notes describe their
+historical states; their unassigned-maintainer statements are superseded by
+this snapshot. Preparation is not a Palomar verification or registration.

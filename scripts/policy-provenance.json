@@ -1,0 +1,36 @@
+{
+  "snapshot_date": "2026-10-20",
+  "scope": "Provenance for local preparation helpers; this record does not certify a Palomar submission or a full mechanical verification.",
+  "current_requirements_url": "https://palomar-registry.org/how-to-submit",
+  "agent_protocol_url": "https://submit.palomar-registry.org/llms.txt",
+  "policy": {
+    "url": "https://github.com/PalomarRegistry/PalomarPolicy/blob/main/CONTRIBUTING.md",
+    "retrieved_content_sha256": "32cfaa48ef8d51a6959df46f73ccff1482d8bbf89b4bb3f878498b518b11edcd"
+  },
+  "palomar_submission": {
+    "repository": "https://github.com/PalomarRegistry/PalomarSubmission",
+    "revision": "d4e41c1d5b0d114c4859e6e5831dc6d3ad1d0d44",
+    "workflow_path": ".github/workflows/submission.yml",
+    "mode": "full",
+    "execution_profile": "palomar-standard-v1",
+    "toolchains_schema_version": 2,
+    "minimum_toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "toolchains_retrieved_sha256": "fd40347e4b586e7c42233b35f11efb006d25033b9a7ded9565719edf7aa98354"
+  },
+  "metadata_schema": {
+    "repository": "https://github.com/mathlib-initiative/formalization.yaml",
+    "revision": "99c678e569c7c4c0772db297c5ddd5e4c9b6322e",
+    "path": "schema/v0.4.schema.json",
+    "version": "v0.4",
+    "sha256": "25ff6b25ca4511635aff4443cf20480c15e59dddf19591c730950b442ea54fce",
+    "upstream_license": "Apache-2.0",
+    "local_path": "scripts/schemas/formalization-v0.4.schema.json"
+  },
+  "lean_action": {
+    "repository": "https://github.com/leanprover/lean-action",
+    "revision": "24581d74d674803a25a81b10b059c5c0cdd344c6",
+    "path": "action.yml",
+    "sha256": "2d7b3c6f245dc144fbb349d17b1b742595a51658b84fdec9fef3b789d26ebdb8"
+  },
+  "readiness": "No human authorship, maintainership, project license, public repository, or registry approval is established by this provenance file."
+}

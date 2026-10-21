@@ -1,0 +1,7 @@
+'ErdosSzemeredi.vector_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosSzemeredi.set_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosSzemeredi.sunflower_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.local_interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.common_space_card_le_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.vector_to_set_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sunflower.vectorBase_eq_manuscript' depends on axioms: [propext, Classical.choice, Quot.sound]

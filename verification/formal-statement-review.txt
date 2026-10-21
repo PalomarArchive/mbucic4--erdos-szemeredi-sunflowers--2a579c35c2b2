@@ -1,0 +1,96 @@
+Formal statement and proof-scope review
+20 October 2026
+
+Source: Bucić, He, and Lee, Proof of the Erdős-Szemerédi sunflower conjecture,
+attached 16-page manuscript. This review concerns its main Theorems 1 and 2,
+the usual no-prefactor Erdős-Szemerédi conclusion, and the proof chain used
+for them. It does not certify the separate literature assertions and
+applications in the introduction and concluding remarks, or the unpublished
+induced Erdős-Sauer reduction mentioned there.
+
+RESULT: No mathematical statement weakening, extra theorem hypothesis,
+nonstandard axiom, or proof hole was identified in the completed Solution.
+The source-level Challenge/Solution comparison passed for all three theorem
+headers and all six supporting definitions. Full Palomar sandboxed Comparator
+execution remains separately required because this environment cannot mount
+/proc in the required bubblewrap sandbox.
+
+1. Definitions and quantifiers
+The ground set Fin N has exactly N points; Fin D has exactly D alphabet symbols.
+Finite families are Finsets, so repeated family entries cannot inflate their
+cardinalities. Every forbidden sunflower consists of an injective Fin k-indexed
+tuple. SetPattern requires one common core equal to each intersection of two
+distinct indexed members. VectorPattern requires each coordinate to be either
+constant or injective. These are the manuscript's ordinary set and vector
+sunflower notions, with no ordering, balancedness, uniformity, or core-size
+restriction added.
+
+2. Exact public results
+ErdosSzemeredi.vector_bound assumes only k >= 3 and D >= 1, and a
+vector-sunflower-free family in (Fin D)^(Fin n). It proves cardinality <=
+[(4k^2)^(1/(k-1)) D^(1-1/(k-1))]^n. The formally checked auxiliary equality
+Sunflower.vectorBase_eq_manuscript identifies the first factor exactly with
+(2k)^(2/(k-1)), as printed in the manuscript. The formal result additionally
+allows n = 0; this strengthens its scope harmlessly.
+ErdosSzemeredi.set_bound assumes k >= 3, N >= 1, and an ordinary
+k-sunflower-free family of subsets of Fin N. It proves cardinality <=
+3 [2 - 1/(16k^3)]^N, exactly Theorem 1.
+ErdosSzemeredi.sunflower_conjecture states that for each k >= 3 there exists
+one real c with 0 < c < 2 such that every such family on every N >= k-1 points
+has cardinality <= c^N. The constant does not depend on N or the family.
+
+3. Crucial proof steps
+The common-space lemma uses the same finite family of functions for every
+non-anchor slice slot. Coefficient independence is a proved equality under
+arbitrary updates of the singled-out coordinate. Its annihilator contraction
+and injectivity/dimension bound are fully proved.
+The interpolation remainder is proved nonzero exactly on pairwise-distinct
+prefixes. Evaluation at repeated earlier values, polynomial degree bounds,
+telescoping, full local support, and coefficient independence are all proved.
+The formal construction omits the manuscript's conditional definition of an
+interpolation polynomial on repeated prefixes: the previous remainder already
+vanishes there, so the same recurrence and extracted terms remain valid.
+Grid interpolation preserves the singled-out low-power factor by deleting and
+reinserting that coordinate; all other exponents are strictly below D.
+Tensorization uses only the final m = k-1 rows for the low-coordinate choice.
+The common exponent family is exactly n <= m * (number of exponents < m), the
+integer form of at least ceil(n/m) low coordinates. The small-alphabet case is
+handled directly and does not assume a nonexistent nontrivial sunflower.
+The counting proof uses a finite weighted enumerator and (1+1/m)^m <= exp(1)
+to give the manuscript's Chernoff estimate. It first obtains the stronger
+constant 4(k-1)^2, then weakens to 4k^2. All conversions to real powers are proved.
+The vector-to-set step uses a finite transitive permutation-action double count,
+an injective encoding of block choices, and a fixed common remainder. It proves
+that vector sunflowers become set sunflowers. The t=0 case is handled explicitly
+by the one-element zero-coordinate cube, filling the manuscript's minor
+notational omission in invoking V_k(D,t) at t=0.
+The exact alphabet choice D=16k^2, ratio C/D=4^(-1/(k-1)), and all numerical
+inequalities yielding 1/(16k^3) are proved. The final absorption uses the explicit
+empty-set-plus-singletons sunflower to obtain strict cardinality < 2^N, a
+geometric tail estimate, and a maximum over finitely many small-size bases.
+
+4. Challenge fidelity and proof closure
+Challenge imports Mathlib only and declares its six mathematical definitions
+explicitly. Solution imports the completed proof modules and does not import
+Challenge. The theorem holes occur only in Challenge, as intended by the
+Challenge/Solution protocol. Whitespace-normalized comparisons confirm exact
+matches of all three theorem headers and all six definition bodies; the JSON
+record includes the source SHA-256 values.
+The fresh export contains the exact three advertised Solution theorem names.
+Its only axiom declarations are propext, Quot.sound, and Classical.choice.
+No unsafe top-level declaration was found. Direct replay passed the default
+Lean kernel, strict NanoDa, and con-ron in verified mode. This adds independent
+proof-checking evidence, while the full sandboxed source-to-statement
+Comparator remains a separate unfinished environmental check.
+
+5. Reporting limitations
+NanoDa reported zero typechecker errors, accepted 25,897 declarations, and
+returned exit code 0. Its log also contains the pretty-printer-only message
+"Unable to print axioms". The strict axiom allowlist and hard-error setting
+were enabled; direct parsing of the export independently confirmed exactly the
+three allowed axiom declarations. con-ron reported 24,461 accepted declarations;
+the count differs because the tools count inductive blocks, constructors,
+recursors, and quotient primitives differently. Original logs are retained.
+The checked version is Lean 4.35.0-rc2 with its pinned matching Mathlib revision.
+A blanket claim that all results and applications in the paper were formalized
+would exceed the checked scope.

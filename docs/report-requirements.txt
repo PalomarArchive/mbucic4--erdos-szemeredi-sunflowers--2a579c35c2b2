@@ -1,0 +1,5 @@
+# Versions used to generate the retained six-page report (Python 3.12).
+reportlab==5.0.1
+matplotlib==3.10.8
+svglib==2.3.0
+pypdf==6.10.0

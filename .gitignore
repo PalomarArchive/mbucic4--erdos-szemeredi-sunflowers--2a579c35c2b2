@@ -1,0 +1,13 @@
+.lake/
+__pycache__/
+*.pyc
+*.olean
+*.ilean
+*.trace
+*.o
+*.a
+*.aux
+*.log
+*.out
+*.toc
+!verification/*.log

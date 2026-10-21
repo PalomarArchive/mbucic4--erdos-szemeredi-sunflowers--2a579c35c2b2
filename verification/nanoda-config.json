@@ -1,0 +1,15 @@
+{
+  "export_file_path": "/workspace/scratch/b3464d594275/tmp/audit/kernels/solution.ndjson",
+  "use_stdin": false,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "unsafe_permit_all_axioms": false,
+  "nat_extension": true,
+  "string_extension": true,
+  "num_threads": 4,
+  "print_success_message": true
+}

@@ -1,0 +1,51 @@
+{
+  "review_date": "2026-10-20",
+  "artifact": "erdos_szemeredi_lean_verification.pdf",
+  "page_count": 6,
+  "size_bytes": 114475,
+  "sha256": "6afb695de8a46d009d0a48a08c3fdb3b8f33e274e1f442ffe88a045a850c191d",
+  "generator": "docs/make-verification-report.py",
+  "generator_sha256": "b80c6fa4d8884a29f144ffb2a711b99a0c1cece1308361296509b1e4c03b8c16",
+  "dependencies": "docs/report-requirements.txt",
+  "pdf_authoring_marker": "executed exactly once before first PDF authoring",
+  "rendering": {
+    "tool": "PyMuPDF 1.26.6",
+    "scale": 1.6,
+    "pages_rendered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "visual_review": {
+    "status": "pass",
+    "reviewers": "two collaborating automated agents; no human review claimed",
+    "checks": [
+      "all six pages visually inspected",
+      "mathematical formulas legible",
+      "tables and citations fit page boundaries",
+      "no clipped text or missing glyphs observed",
+      "headers and page numbers correct"
+    ]
+  },
+  "content_review": {
+    "status": "pass",
+    "evidence": "retained verification records and formalization.yaml",
+    "distinctions": [
+      "all three Solution theorems accepted by direct checkers",
+      "final project build incremental",
+      "vector-only sandboxed Comparator attempt blocked before comparison",
+      "human author/maintainer/license fields unset",
+      "no submission or registration performed"
+    ]
+  },
+  "reproduction": {
+    "command": "python3 docs/make-verification-report.py --output docs/erdos_szemeredi_lean_verification.pdf",
+    "result": "a second execution produced a six-page report of the same size; byte-identical PDF serialization is not asserted",
+    "proof_rebuild_required": false
+  },
+  "proof_sources_modified_for_report": false
+}

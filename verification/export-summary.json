@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "11acb17ec6b07a8f9e9173e6845197929540936b",
+      "version": "4.35.0-rc2"
+    }
+  },
+  "ndjson_lines": 2328280,
+  "record_types": {
+    "meta": 1,
+    "in,str": 86863,
+    "il,succ": 226,
+    "ie,sort": 142,
+    "const,ie": 55675,
+    "forallE,ie": 154583,
+    "il,param": 54,
+    "bvar,ie": 143,
+    "app,ie": 1733155,
+    "ie,lam": 205693,
+    "inductive": 674,
+    "in,num": 60530,
+    "ie,proj": 1908,
+    "def": 6139,
+    "il,max": 695,
+    "quot": 4,
+    "thm": 17627,
+    "axiom": 3,
+    "ie,natVal": 123,
+    "il,imax": 57,
+    "ie,letE": 3775,
+    "ie,strVal": 192,
+    "opaque": 18
+  },
+  "axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "unsafe_top_level_declarations": [],
+  "requested_theorems_present": {
+    "ErdosSzemeredi.vector_bound": true,
+    "ErdosSzemeredi.set_bound": true,
+    "ErdosSzemeredi.sunflower_conjecture": true
+  },
+  "nanoda_checked_declarations": 25897,
+  "con_ron_accepted_declarations": 24461,
+  "count_note": "Checkers count inductive blocks, constructors, recursors, and quotient primitives differently; these are the exact counts reported by each checker."
+}

@@ -1,0 +1,50 @@
+{
+  "prepared_at_utc": "2026-10-21T20:19:37.016461+00:00",
+  "scope": "Prepared submission snapshot for review; not a public push, full mechanical result, intake, or registration",
+  "proposed_repository": "mbucic4/erdos-szemeredi-sunflowers",
+  "proposed_responsible_maintainers": [
+    "Matija Bucić"
+  ],
+  "proposed_authorization_relationship": "maintainer",
+  "relationship_meaning": "I am a responsible author or maintainer of the substantive formalization",
+  "comparator_config_path": "comparator.json",
+  "prior_archive_sha256": "fd744f098dba1bd9e9c4231ed66578dcac3a7c0ae854f8d3024d36552b317045",
+  "modified_prior_files": [
+    {
+      "path": ".github/workflows/palomar-preflight.yml",
+      "before_sha256": "6572790ecbfe59e63c2577d10d366e17debdaec449ec18854f7a503cd8685cc5",
+      "after_sha256": "48198452bfeb08d7181368aee6f0da9cfdaf7764c380fc4858c82a1acc458d37"
+    },
+    {
+      "path": "README.md",
+      "before_sha256": "1b7466e32917c6ddf6c5975131fba44af8ce2faef3ad0b91eab6abe5687a7772",
+      "after_sha256": "e5112d27cf547ca453ad529fe6c6fa0031037c1cb0dc2d76d6f26245f3cccee3"
+    },
+    {
+      "path": "docs/public-metadata.txt",
+      "before_sha256": "a15348841e826999e907ccf7f9d83247d14c22392a6ef72fcbadc5010c4282b0",
+      "after_sha256": "182385982e5deaa67c601a80e67fdb636e690da3001847f3140521b26c288c47"
+    },
+    {
+      "path": "formalization.yaml",
+      "before_sha256": "7e2278b60154f9a1add8d9293f39638fbd389570c3432f190248b929b1d9e5fe",
+      "after_sha256": "f8d037ce8f52eda939ff8e999c5e9bd70865251df01571997bedb7cc94752d58"
+    },
+    {
+      "path": "scripts/README.md",
+      "before_sha256": "87890fbc40ead103ef812741cea221cda86aae544c803a7af697d76c01cb4c23",
+      "after_sha256": "be87f6e763ed76ac695e777e4a3f41d617734ff4a8b83e9f8874bb0b4f326344"
+    }
+  ],
+  "all_19_Lean_sources_unchanged": true,
+  "all_prior_verification_records_unchanged": true,
+  "historical_report_and_generator_unchanged": true,
+  "toolchain_dependencies_and_comparator_targets_unchanged": true,
+  "local_preflight": "verification/submission-local-preflight.json",
+  "local_source_status": "pass",
+  "local_metadata_status": "pass",
+  "dependency_checkout": "Clean locally restored cache at exact manifest revision; excluded from commit",
+  "full_official_mechanical_preflight": "not run; requires public repository",
+  "external_submission": "not performed",
+  "approval": "Proposed repository and maintainer are awaiting user confirmation"
+}

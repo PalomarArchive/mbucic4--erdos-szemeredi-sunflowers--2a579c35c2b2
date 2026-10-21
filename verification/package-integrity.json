@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-10-20T11:03:24.301563+00:00",
+  "proof_status": "complete for the three Solution declarations",
+  "lean_build": "pass",
+  "independent_kernels": {
+    "leanchecker": "pass",
+    "nanoda_strict": "pass",
+    "con_ron_verified": "pass"
+  },
+  "frozen_dependency_source_hashes_match": true,
+  "static_preflight_source_hashes_match": true,
+  "retained_checker_log_hashes_match": true,
+  "all_lean_source_files": 19,
+  "intentional_challenge_holes": 3,
+  "palomar_sandboxed_comparator": "blocked before comparison by required proc mount",
+  "palomar_full_mechanical_preflight": "not run",
+  "metadata": "draft: human authors, responsible maintainers, and license unselected",
+  "external_submission": "not performed",
+  "report_sha256": "6afb695de8a46d009d0a48a08c3fdb3b8f33e274e1f442ffe88a045a850c191d",
+  "excluded_from_archive": [
+    "dependency caches",
+    "Lean binaries",
+    "compiled artifacts",
+    "125 MB proof export",
+    "original source manuscript"
+  ],
+  "note": "This package record checks preservation of the already verified proof and its evidence; it is not a Palomar verification result."
+}
